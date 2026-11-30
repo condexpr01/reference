@@ -37,8 +37,8 @@
 
 ## 数据
 > TLV(type-length-value)    
-> BER(basic encoding ruls): [type 1B][length 1B][data]    
-> DER(distinguished encoding ruls): [type 1B][length nB][data]    
+> BER(basic encoding rules): [type 1B][length 1B][data]    
+> DER(distinguished encoding rules): [type 1B][length nB][data]    
 > DER的length在最高位为0时1B，最高位为1时用低7位描述的长度    
 
 ## 封装/分用

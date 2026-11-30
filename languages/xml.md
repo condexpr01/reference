@@ -7,12 +7,10 @@
 <extParsedEnt>      ::= <TextDecl>? <content> - <Char>* <RestrictedChar> <Char>*
 <Names>             ::= <Name> (#x20 <Name>)*
 <extSubset>         ::= <TextDecl>? <extSubsetDecl>
-<STag>              ::= '<' <Name> (<S> <Attribute>)* <S>? '>'
-<ETag>              ::= '</' <Name> <S>? '>'
 
 (***************************************)
 <prolog>  ::= <XMLDecl> <Misc>* (<doctypedecl> <Misc>*)?
-<element> ::= <EmptyElemTag>
+<element> ::= <EmptyElemTag> | <STag> <content> <ETag>
 <Misc>    ::= <Comment> | <PI> | <S>
 /* any Unicode character, excluding the surrogate blocks, FFFE, and FFFF. */
 <Char>    ::= [#x1-#xD7FF] 
@@ -25,6 +23,9 @@
 <extSubsetDecl>     ::= ( <markupdecl> | <conditionalSect> | <DeclSep>)*
 
 (***************************************)
+<STag>              ::= '<' <Name> (<S> <Attribute>)* <S>? '>'
+<ETag>              ::= '</' <Name> <S>? '>'
+
 <XMLDecl>       ::= '<?xml' <VersionInfo> <EncodingDecl>? <SDDecl>? <S>? '?>'
 <doctypedecl>   ::= '<!DOCTYPE' <S> <Name> (<S> <ExternalID>)? <S>? ('[' <intSubset> ']' <S>?)? '>'
 <EmptyElemTag>  ::= '<' <Name> (<S> <Attribute>)* <S>? '/>'
@@ -46,7 +47,7 @@
 <Attribute>    ::= <Name> <Eq> <AttValue>
 <PITarget> ::= <Name> - (('X' | 'x') ('M' | 'm') ('L' | 'l'))
 
-<CDStart>           ::= '<![' <CDATA> '['
+<CDStart>           ::= '<![CDATA['
 <CDEnd>             ::= ']]>'
 <CData>             ::= (<Char>* - (<Char>* ']]>' <Char>*))
 <includeSect>       ::= '<![' <S>? 'INCLUDE' <S>? '[' <extSubsetDecl> ']]>'

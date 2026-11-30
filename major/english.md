@@ -173,17 +173,6 @@
 ```
 
 
-## 语感
-> <font color=#ff0044>$ 以终止符匹配模式，选合适的模式 $</font>    
-
-```text
-比如cpp写循环，那么会想到模式tag为for里的终止符for，
-由for可以索引到范围for和普通for的模式，再根据参数情况确定使用哪个
-(* tag: "for"，循环 *)
-"for" '(' <init_statement> [<condition>] ';' [<expression>] ')' <statement>
-"for" '(' [<init_statement>] <for_range_declaration> ':' <for_range_initializer> ')' <statement>
-```
-
 ## 元音
 <font color=#ffa500>
 

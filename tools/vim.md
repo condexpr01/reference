@@ -8,6 +8,11 @@
 |<font color=#39c5bb>j</font>|<font color=#ffa500>下移光标</font>|
 |<font color=#39c5bb>k</font>|<font color=#ffa500>上移光标</font>|
 |<font color=#39c5bb>l</font>|<font color=#ffa500>右移光标</font>|
+|<font color=#39c5bb>H</font>|<font color=#ffa500>屏幕顶行</font>|
+|<font color=#39c5bb>L</font>|<font color=#ffa500>屏幕底行</font>|
+|<font color=#39c5bb>M</font>|<font color=#ffa500>屏幕中行</font>|
+|<font color=#39c5bb>m{mark}</font>|<font color=#ffa500>标记(可以用:marks查看)</font>|
+|<font color=#39c5bb>'{mark}</font>|<font color=#ffa500>跳转到标记(可以用:marks查看)</font>|
 |<font color=#39c5bb>:redir @{a-zA-Z@"\*+} , :redir end</font>|<font color=#ffa500>重定向消息到寄存器</font>|
 |<font color=#39c5bb>:w</font>|<font color=#ffa500>保存</font>|
 |<font color=#39c5bb>:wa</font>|<font color=#ffa500>保存全部</font>|

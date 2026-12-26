@@ -226,18 +226,18 @@ a:all ugo
 LD_PRELOAD环境变量可以使提前加载库
 ```
 
+# Kitty Configuration
+
+> location: `~/.config/kitty/kitty.conf`    
+> Full screen: by KDE window rules    
+
+```conf
+background_opacity 0.86
+```
+
 
 <font color=#ff0044>
 <center>Written by Vito Devlin:tada:</center>
 <center>condexpr01@outlook.com</center>
 </font>
-
-
-
-
-
-
-
-
-
 
